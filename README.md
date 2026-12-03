@@ -29,8 +29,8 @@ This is a static site compatible with GitHub Pages and static hosting platforms.
 
 ## Before publishing widely
 
-- Review the included resume PDF to ensure it is current.
-- Certificate entries are listed without document links because the certificate files are not in the repository. Add verified certificate files before enabling download links.
+- The updated resume PDF is included; review it periodically for accuracy and freshness.
+- Certificate PDFs/image are stored at repository root and linked from the Certifications section.
 - Check education details, grades, skill claims and contact details for accuracy and desired privacy.
 - Verify the deployed site, responsiveness and all outgoing links.
 
