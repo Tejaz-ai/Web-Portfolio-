@@ -1,28 +1,39 @@
-# Tejas Choudhar — Portfolio
+# Tejas Choudhar — Personal Portfolio
 
-Personal portfolio website built with plain HTML, CSS, and JavaScript (no frameworks, no build step).
+A responsive personal portfolio website highlighting deployed products, collaborative development and applied AI/ML work.
+
+**Built with:** HTML, CSS and JavaScript (no frameworks or build step).
+
+## Featured work
+
+- **System Window** — independent gamified life management app ([showcase](https://github.com/tejas-choudhar/system-window-showcase) · [app](https://system-window-pi.vercel.app/); invite-only login).
+- **TechPath** — collaborative full-stack AI engineering learning platform ([repository](https://github.com/YashArjunBilange/TechPath) · [live](https://aitechpath.onrender.com)).
+- **CineMatch** — NLP-powered content-based recommendation system ([repository](https://github.com/tejas-choudhar/cinematch) · [demo](https://cinematchshows.streamlit.app/)).
+- **Fake Job Detection** — academic NLP classification project ([repository](https://github.com/tejas-choudhar/Fake-job-detection)).
 
 ## Structure
-```
-portfolio/
-├── index.html      # All page content/sections
-├── style.css       # All styling
-├── script.js       # Mobile nav toggle, footer year
-└── README.md
-resume.txt
-```
 
-## Running locally
-Just open `index.html` in a browser — no build tools required.
+- `index.html` — page sections, projects and contact links
+- `style.css` — responsive layouts and light/dark themes
+- `script.js` — navigation, theme switching and interactions
+- `theme-init.js` — theme initialization
+- `resume.pdf` — resume download currently included in the repository
 
-## Deploying to GitHub Pages
-1. Push this folder to a GitHub repository (e.g. `portfolio` or `<username>.github.io`).
-2. Go to **Settings → Pages** in the repo.
-3. Set source to the `main` branch, root folder.
-4. Your site will be live at `https://<username>.github.io/<repo-name>/`.
+## Run locally
 
-## To customize
-- Replace the `#` placeholder links in the Contact section (LinkedIn, GitHub, LeetCode, HackerRank, Kaggle) with real URLs.
-- Add a profile photo to `assets/` and reference it in the hero section if desired.
-- Colors and fonts are controlled via CSS variables at the top of `css/style.css`.
-- the style was updated
+Open `index.html` in a browser. No package installation or build step is necessary.
+
+## Deploy
+
+This is a static site compatible with GitHub Pages and static hosting platforms. On GitHub Pages, select **Settings → Pages → Deploy from a branch**, then choose the default branch and `/(root)`.
+
+## Before publishing widely
+
+- Review the included resume PDF to ensure it is current.
+- Certificate links in the Certifications section refer to files not currently in the repository; upload verified documents or remove the links.
+- Check education details, grades, skill claims and contact details for accuracy and desired privacy.
+- Verify the deployed site, responsiveness and all outgoing links.
+
+## Maintenance
+
+Add future projects as new `project-card` entries under the Projects section in `index.html`. Keep project claims and links accurate and update the README when significant changes are made.
