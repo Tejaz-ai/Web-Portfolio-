@@ -30,7 +30,7 @@ This is a static site compatible with GitHub Pages and static hosting platforms.
 ## Before publishing widely
 
 - Review the included resume PDF to ensure it is current.
-- Certificate links in the Certifications section refer to files not currently in the repository; upload verified documents or remove the links.
+- Certificate entries are listed without document links because the certificate files are not in the repository. Add verified certificate files before enabling download links.
 - Check education details, grades, skill claims and contact details for accuracy and desired privacy.
 - Verify the deployed site, responsiveness and all outgoing links.
 
