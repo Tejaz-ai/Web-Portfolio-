@@ -483,6 +483,10 @@ section[id] { scroll-margin-top: 72px; }
 }
 
 /* ---------- Projects ---------- */
+.portfolio-section-intro { max-width: 740px; margin: -1rem 0 2rem; color: var(--ink-muted); }
+.project-eyebrow { font-family: var(--font-mono); font-size: .7rem; letter-spacing: .045em; text-transform: uppercase; color: var(--accent); margin-bottom: .75rem; }
+.project-note { font-size: .74rem; color: var(--ink-muted); margin-top: .9rem; }
+
 .projects-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
 
 .project-card {
