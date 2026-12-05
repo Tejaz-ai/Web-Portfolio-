@@ -157,7 +157,26 @@ section[id] { scroll-margin-top: 72px; }
 }
 
 .text-link:hover { border-bottom-color: currentColor; }
-.text-link, .btn-text { text-underline-offset: 3px; }
+.text-link, .btn-outline {
+  display: inline-block;
+  padding: calc(0.8rem - 1px) calc(1.6rem - 1px);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-sm);
+  color: var(--accent);
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.btn-outline:hover {
+  transform: translateY(-2px);
+  background: var(--accent);
+  color: var(--paper);
+}
+
+.btn-outline:active { transform: translateY(0); }
+
+.btn-text { text-underline-offset: 3px; }
 .text-link-ink { color: var(--ink); }
 
 .rule { border: 0; border-top: 1px solid var(--line); margin: 1rem 0; }
@@ -651,7 +670,7 @@ section[id] { scroll-margin-top: 72px; }
   .rise { animation: none; opacity: 1; }
   .curve { animation: none; stroke-dashoffset: 0; }
   .curve-dot { animation: none; opacity: 1; }
-  .card, .stat-badge, .chip, .btn-solid { transition: none; }
+  .card, .stat-badge, .chip, .btn-solid, .btn-outline { transition: none; }
 }
 
 /* ---------- Print ---------- */
